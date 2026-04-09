@@ -1,4 +1,4 @@
-# 今天吃什么 - Meal Recommendation Skill
+# Meal Recommendation - 今天吃什么
 
 > 基于 OpenClaw 的智能菜谱推荐系统
 
